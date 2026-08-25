@@ -12,5 +12,5 @@ or advertising.
 Kerbside NSW is a notebook, not a parking authority. Always read the sign on the
 street before walking away.
 
-[Privacy policy]({{ '/privacy/' | relative_url }}) ·
-[Support]({{ '/support/' | relative_url }})
+[Privacy policy](https://mehul72.github.io/kerbside/privacy/) ·
+[Support](https://mehul72.github.io/kerbside/support/)
