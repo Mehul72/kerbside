@@ -1,5 +1,7 @@
 # Kerbside NSW
 
+[Engineering write-up by Mehul Fursule](https://www.mehulfursule.com/work/kerbside)
+
 Remember where you parked, what the NSW parking sign said, and how much time is
 left. Kerbside NSW works on your iPhone without an account, server, analytics,
 or advertising.
